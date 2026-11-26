@@ -1,5 +1,9 @@
 # CPU SchedLab
 
+[![tests](https://github.com/mohammad-almakawi/cpu-schedlab/actions/workflows/tests.yml/badge.svg)](https://github.com/mohammad-almakawi/cpu-schedlab/actions/workflows/tests.yml)
+![python](https://img.shields.io/badge/python-3.12-blue)
+![license](https://img.shields.io/badge/license-MIT-green)
+
 A small simulator that shows how an operating system decides which process gets the CPU next.
 You give it a list of processes, pick an algorithm, and it builds the timeline (Gantt chart)
 and works out waiting, turnaround and response times.
@@ -83,3 +87,7 @@ nothing runs before it arrives), so a bug in an algorithm shows up as an error i
    Use at least one example we solved by hand in the lectures.
 3. `python -m unittest` must pass.
 4. Open a pull request and I'll merge it.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
